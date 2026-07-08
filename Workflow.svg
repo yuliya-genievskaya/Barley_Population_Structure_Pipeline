@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1120" viewBox="0 0 900 1120">
+<style>
+.box{fill:#f7f7f7;stroke:#333;stroke-width:2;rx:8}
+.title{font:700 20px Arial}
+.text{font:16px Arial}
+.arrow{stroke:#555;stroke-width:2;marker-end:url(#a)}
+</style>
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+<polygon points="0 0, 8 3, 0 6" fill="#555"/>
+</marker>
+</defs>
+<text x="450" y="35" text-anchor="middle" class="title">Barley Population Structure Pipeline</text>
+<rect class="box" x="250" y="70" width="400" height="48"/>
+<text class="text" x="450" y="100" text-anchor="middle">00_External_Analyses.ps1</text>
+<line class="arrow" x1="450" y1="118" x2="450" y2="142"/>
+<rect class="box" x="250" y="150" width="400" height="48"/>
+<text class="text" x="450" y="180" text-anchor="middle">00_Prepare_data.R</text>
+<line class="arrow" x1="450" y1="198" x2="450" y2="222"/>
+<rect class="box" x="250" y="230" width="400" height="48"/>
+<text class="text" x="450" y="260" text-anchor="middle">01_Diversity.R</text>
+<line class="arrow" x1="450" y1="278" x2="450" y2="302"/>
+<rect class="box" x="250" y="310" width="400" height="48"/>
+<text class="text" x="450" y="340" text-anchor="middle">02_PCA.R</text>
+<line class="arrow" x1="450" y1="358" x2="450" y2="382"/>
+<rect class="box" x="250" y="390" width="400" height="48"/>
+<text class="text" x="450" y="420" text-anchor="middle">03_DAPC.R</text>
+<line class="arrow" x1="450" y1="438" x2="450" y2="462"/>
+<rect class="box" x="250" y="470" width="400" height="48"/>
+<text class="text" x="450" y="500" text-anchor="middle">04_sNMF.R</text>
+<line class="arrow" x1="450" y1="518" x2="450" y2="542"/>
+<rect class="box" x="250" y="550" width="400" height="48"/>
+<text class="text" x="450" y="580" text-anchor="middle">05_tree_IBS.R</text>
+<line class="arrow" x1="450" y1="598" x2="450" y2="622"/>
+<rect class="box" x="250" y="630" width="400" height="48"/>
+<text class="text" x="450" y="660" text-anchor="middle">06_kinship.R</text>
+<line class="arrow" x1="450" y1="678" x2="450" y2="702"/>
+<rect class="box" x="250" y="710" width="400" height="48"/>
+<text class="text" x="450" y="740" text-anchor="middle">07_AMOVA.R</text>
+<line class="arrow" x1="450" y1="758" x2="450" y2="782"/>
+<rect class="box" x="250" y="790" width="400" height="48"/>
+<text class="text" x="450" y="820" text-anchor="middle">08_FST.R</text>
+<line class="arrow" x1="450" y1="838" x2="450" y2="862"/>
+<rect class="box" x="250" y="870" width="400" height="48"/>
+<text class="text" x="450" y="900" text-anchor="middle">09_LD.R</text>
+<line class="arrow" x1="450" y1="918" x2="450" y2="942"/>
+<rect class="box" x="250" y="950" width="400" height="48"/>
+<text class="text" x="450" y="980" text-anchor="middle">10_Private_SNPs.R</text>
+</svg>

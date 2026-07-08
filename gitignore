@@ -1,0 +1,39 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+
+# Temporary
+*.tmp
+*.bak
+*.swp
+
+# Logs
+Logs/
+*.log
+
+# Results (keep folder structure only)
+Results/Figures/*
+Results/Tables/*
+Results/Objects/*
+Results/QC/*
+!Results/Figures/.gitkeep
+!Results/Tables/.gitkeep
+!Results/Objects/.gitkeep
+!Results/QC/.gitkeep
+
+# Large genetic files (optional)
+*.bed
+*.bim
+*.fam
+*.vcf
+*.vcf.gz
+*.geno
+*.snmfProject
+
+# OS
+Thumbs.db
+.DS_Store
