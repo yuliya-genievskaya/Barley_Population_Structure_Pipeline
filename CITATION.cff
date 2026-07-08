@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+
+title: "Barley Population Structure Pipeline"
+
+message: "If you use this pipeline, please cite it using the metadata below."
+
+type: software
+
+authors:
+  - family-names: Genievskaya
+    given-names: Yuliya
+    affiliation: Institute of Plant Biology and Biotechnology
+    orcid: https://orcid.org/0000-0001-5987-2952
+
+repository-code: https://github.com/yuliya-genievskaya/Barley_Population_Structure_Pipeline
+
+license: MIT
+
+version: 1.0.0
+
+date-released: 2026-07-08
+
+keywords:
+  - barley
+  - SNP
+  - population genetics
+  - PCA
+  - DAPC
+  - sNMF
+  - FST
+  - LD
