@@ -36,6 +36,8 @@ collections.
 09\_LD.R
 10\_Private\_SNPs.R
 
+11\_SNP\_density
+
 
 
 \---
@@ -50,21 +52,26 @@ functions.R
 10\_Private\_SNPs.R
 
 &#x20;   Input/
-        SNP\\\_numeric\\\_sorted\\\_QB.txt
-        Marker\\\_information.txt
-        QB CODE ВАЖНО.txt
-        IBS.mibs
-        IBS\\\_QB.mibs.id
-        LD.ld
-        FST/
-        PLINK/
-        VCF/
-        Populations/
+SNP\\\_numeric\\\_sorted\\\_QB.txt
+Marker\\\_information.txt
+QB CODE ВАЖНО.txt
+IBS.mibs
+IBS\\\_QB.mibs.id
+LD.ld
+FST/
+PLINK/
+VCF/
+Populations/
 
-    Results/
+&#x20;   Results/
         Figures/
         Tables/
         Objects/
+
+
+
+
+
 
 
 
@@ -88,6 +95,8 @@ Script              Analysis
 08\_FST.R            Pairwise weighted FST
 09\_LD.R             Genome-wide and chromosome-specific LD decay
 10\_Private\_SNPs.R   Identification of private SNPs
+
+11\_SNP\_density.R    SNP density in genome
 
 \---
 
@@ -131,7 +140,7 @@ Required packages include:
 Run external analyses:
 
 ``` powershell
-.\\\\00\\\_External\\\_Analyses.ps1
+.\\\\\\\\00\\\\\\\_External\\\\\\\_Analyses.ps1
 ```
 
 ### Step 2
@@ -139,18 +148,20 @@ Run external analyses:
 Run the R scripts sequentially:
 
 ``` r
-source("00\\\_Prepare\\\_data.R")
+source("00\\\\\\\_Prepare\\\\\\\_data.R")
 
-source("01\\\_Diversity.R")
-source("02\\\_PCA.R")
-source("03\\\_DAPC.R")
-source("04\\\_sNMF.R")
-source("05\\\_tree\\\_IBS.R")
-source("06\\\_kinship.R")
-source("07\\\_AMOVA.R")
-source("08\\\_FST.R")
-source("09\\\_LD.R")
-source("10\\\_Private\\\_SNPs.R")
+source("01\\\\\\\_Diversity.R")
+source("02\\\\\\\_PCA.R")
+source("03\\\\\\\_DAPC.R")
+source("04\\\\\\\_sNMF.R")
+source("05\\\\\\\_tree\\\\\\\_IBS.R")
+source("06\\\\\\\_kinship.R")
+source("07\\\\\\\_AMOVA.R")
+source("08\\\\\\\_FST.R")
+source("09\\\\\\\_LD.R")
+source("10\\\\\\\_Private\\\\\\\_SNPs.R")
+
+source("11\\\\\\\_SNP\\\\\\\_density.R")
 ```
 
 \---
